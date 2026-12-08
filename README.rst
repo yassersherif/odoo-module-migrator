@@ -19,8 +19,7 @@ This library will:
 * commit your changes
 * display warnings or errors in the log if your code contains obsolete code patterns
 
-This project is about migrating code. If you're looking for database data migration
-between Odoo versions, check out the https://github.com/OCA/OpenUpgrade project.
+This project is about migrating code.
 
 **INFO log**
 
@@ -222,4 +221,3 @@ Authors
 Contributors
 ------------
 
-* Sylvain LE GAL (https://www.twitter.com/legalsylvain)
