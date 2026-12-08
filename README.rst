@@ -193,31 +193,4 @@ Changes
 [REF] Remove useless commented code.
 [REF] Create ``_commit_changes()`` and ``_replace_in_file()`` functions.
 
-* Meta
-
-[FIX] GitHub URL of the project in setup.py.
-[ADD] Travis file + links to coveralls.
-[ADD] test_requirements.txt.
-
-* Migration script
-
-[ADD] Migration from 12.0 to 13.0 and add a warning if references to web_settings_dashboard are found, courtesy of @yelizariev.
-[ADD] Bump version in manifest file.
-[ADD] Set installable to True.
-
-0.1.2 (October 10, 2019)
-------------------------
-
-* First release.
-
-Credits
-=======
-
-Authors
--------
-
-* GRAP, Groupement Régional Alimentaire de Proximité (http://www.grap.coop)
-
-Contributors
-------------
 
